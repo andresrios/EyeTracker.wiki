@@ -3,7 +3,7 @@
 Lets get started.
 
 ## What do you need?
-I order to run the calibration logic you will need the [Calibration_logic_v0.3.py](https://github.com/andresrios/EyeTracker/blob/master/Calibration_logic_v0.3.py) file which runs with [Python 2.7](https://www.python.org/downloads/release/python-2715/) and the folder [img] (https://github.com/andresrios/EyeTracker/tree/master/img) which contains the some images files that you'll see on the menu.
+I order to run the calibration logic you will need the [Calibration_logic_v0.3.py](https://github.com/andresrios/EyeTracker/blob/master/Calibration_logic_v0.3.py) file which runs with [Python 2.7](https://www.python.org/downloads/release/python-2715/) and the folder [img](https://github.com/andresrios/EyeTracker/tree/master/img) which contains the some images files that you'll see on the menu.
 
 You'll need three libraries: `import pygame`, `import time`,`import random`.
 
